@@ -6,4 +6,10 @@ This is made possible by the use of [MetalUI](https://github.com/0xLet/MetalUI),
 
 One could use MetalUI for 2D graphics (or possibly something else), but SwiftUI already has good 2D support (see e.g. [Shapes](https://developer.apple.com/documentation/swiftui/shapes), [Drawing and Graphics](https://developer.apple.com/documentation/swiftui/drawing-and-graphics)). Also, for VisionOS, Apple provides 3D options (see Shapes, Drawing and graphics). As can be seen in the second constructor in [Sphere.swift](https://github.com/colinrford/BasicSurfaces/blob/master/BasicSurfaces/BasicSurface/Sphere.swift), MetalKit alone is sufficient for setting up compute passes (calling `kernel` shaders). So, at least to me, the most appealing application of MetalUI is 3D graphics. Hence BasicSurfaces. 
 
+
+## Useful links
+* [Metal Shading Language Specification](https://developer.apple.com/metal/Metal-Shading-Language-Specification.pdf)
+* [Metal Best Practices Guide](https://developer.apple.com/library/archive/documentation/3DDrawing/Conceptual/MTLBestPracticesGuide/index.html#//apple_ref/doc/uid/TP40016642), this link may or may not work, but said link was found from the MSL Spec
+* [Metal by Example](https://metalbyexample.com)
+
 (wiki is wip, will be extended soon)
